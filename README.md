@@ -1,3 +1,5 @@
+![Bannière de Alex Toolkit](docs/banniere.png)
+
 # Alex Toolkit
 by AleexLeDev – diagnostiquez, réparez, optimisez et sécurisez Windows 10 & 11 depuis une seule application moderne : bilan de santé matériel, réparation système en un clic, grand nettoyage, bouclier anti-télémétrie, optimisation gaming, outils réseau et console de démarrage avancée. Aucun outil tiers à installer, aucun compte, aucun traceur.
 
